@@ -1,0 +1,54 @@
+{
+    "video_path": "1 Lakh.mp4",
+    "total_frames": 518,
+    "processed_frames": 4,
+    "processing_percentage": 0.7722007722007722,
+    "fps": 30.0,
+    "duration": 17.266666666666666,
+    "motion_threshold": 10.0,
+    "periodic_interval": 8.0,
+    "min_frame_gap": 4.0,
+    "frame_counts": [
+        805.733642578125,
+        619.0920867919922,
+        711.9940287272135,
+        534.9310127496719
+    ],
+    "frame_numbers": [
+        2,
+        167,
+        240,
+        480
+    ],
+    "timestamps": [
+        0.06666666666666667,
+        5.566666666666666,
+        8.0,
+        16.0
+    ],
+    "motion_values": [
+        10.512161254882812,
+        14.166552543640137,
+        2.5811333656311035,
+        0.006785552017390728
+    ],
+    "density_levels": [
+        "ultra_dense",
+        "ultra_dense",
+        "ultra_dense",
+        "ultra_dense"
+    ],
+    "selection_reasons": [
+        "motion",
+        "motion",
+        "periodic",
+        "periodic"
+    ],
+    "total_count": 2671.7507708470025,
+    "average_count": 667.9376927117506,
+    "max_count": 805.733642578125,
+    "min_count": 534.9310127496719,
+    "std_count": 101.24889465432067,
+    "motion_selected": 2,
+    "periodic_selected": 2
+}

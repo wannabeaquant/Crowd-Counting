@@ -1,0 +1,28 @@
+# Core deep learning
+torch>=1.8.0
+torchvision>=0.9.0
+
+# Image processing
+scikit-image
+opencv-python
+pillow
+numpy
+
+# Data processing
+scipy
+h5py
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+
+# Optional: For satellite images
+scikit-learn
+cartopy
+folium
+geopandas
+requests

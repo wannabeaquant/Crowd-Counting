@@ -1,0 +1,5 @@
+Frame,Timestamp(s),Count,Motion,Density,Reason
+2,0.07,805.73,10.51,ultra_dense,motion
+167,5.57,619.09,14.17,ultra_dense,motion
+240,8.00,711.99,2.58,ultra_dense,periodic
+480,16.00,534.93,0.01,ultra_dense,periodic
